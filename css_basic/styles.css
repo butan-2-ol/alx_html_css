@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    flex-direction: column
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    flex: auto;
+}
+
+article {
+    display: flex;
+    flex: 2;
+    overflow-y: auto;
+}
+
+aside {
+    display: flex;
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* Logo styling */
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    padding-right: 15px;
+    color: purple;
+}
+
+/* Optional: make nav items aligned nicely */
+header ul {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+
+/* Styles inside the article */
+article h1, article h2, article h3 {
+    color: #4a148c;      /* A nice purple tone */
+    margin-bottom: 10px;
+}
+
+article p {
+    line-height: 1.6;
+    color: #333;
+}
+
+article img {
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* Style the learners table */
+article table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+article th {
+    background-color: #f3e5f5;
+    color: #4a148c;
+    padding: 10px;
+    text-align: left;
+}
+
+article td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
